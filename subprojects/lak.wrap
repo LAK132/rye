@@ -1,4 +1,5 @@
 [wrap-git]
 url = https://github.com/LAK132/lak
-revision = c3ae08818708c27961f9046cf3ff27e7dd991024
+revision = 32ed4defc7cd795cd0186f40e8da6de14277d487
 depth = 1
+nix-hash = sha256-Ig+F0mzNbKv95hBSV94MYLsQSAhaLucHZCAj96UZvwo=

@@ -3,6 +3,7 @@ url = https://github.com/LibRaw/LibRaw
 revision = 94b6cb5e2a4ee137b1b59fcac73be258d5a90277
 depth = 1
 patch_directory = libraw
+nix-hash = sha256-Gt9KuGzK24RjTgxO8wKPKRdc4rKNMb0PSxbGJ9Ugg9E=
 
 [provide]
 dependency_names = libraw
